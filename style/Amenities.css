@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ================= AMENITIES ================= */
+
+.amenities{
+    position:relative;
+    width:100%;
+    min-height:660px;
+    background:url("../images/footer-bg.jpg") center/cover no-repeat;
+    padding:70px 7% 95px;
+    overflow:hidden;
+}
+
+.amenities > .overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(5,10,18,.72);
+    z-index:1;
+}
+
+/* Container */
+
+.amenities > .container{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:1120px;
+    margin:auto;
+}
+
+/* Heading */
+
+.amenities .heading{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:22px;
+}
+
+.amenities .head-logo{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+}
+
+.amenities .heading h1{
+    font-size:30px;
+    font-weight:800;
+    color:#fff;
+    margin:0;
+}
+
+/* ================= TABS ================= */
+
+.amenities > .container > input{
+    display:none;
+}
+
+.amenities .tabs{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:28px;
+}
+
+.amenities .tabs label{
+    min-width:145px;
+    padding:8px 20px;
+    text-align:center;
+    border:1.5px solid #fff;
+    border-radius:35px;
+    color:#fff;
+    background:transparent;
+    cursor:pointer;
+    font-size:10px;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+/* Default - Outdoor Active */
+
+#outdoor:checked ~ .tabs label:first-child{
+    background:#fff;
+    color:#111;
+}
+
+#outdoor:checked ~ .tabs label:last-child{
+    background:transparent;
+    color:#fff;
+}
+
+/* Clubhouse Active */
+
+#club:checked ~ .tabs label:first-child{
+    background:transparent;
+    color:#fff;
+}
+
+#club:checked ~ .tabs label:last-child{
+    background:#fff;
+    color:#111;
+}
+
+/* ================= MAIN LAYOUT ================= */
+
+.amenities .content{
+    display:grid;
+    grid-template-columns:260px 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+/* Left */
+
+.amenities .content > .left{
+    min-width:0;
+}
+
+.amenities .left h2{
+    font-size:28px;
+    font-weight:300;
+    color:#fff;
+    line-height:1.25;
+    margin-bottom:20px;
+}
+
+.amenities .left span{
+    font-weight:800;
+}
+
+.amenities .left button{
+    padding:8px 22px;
+    border:1.5px solid #fff;
+    border-radius:30px;
+    background:transparent;
+    color:#fff;
+    font-size:11px;
+    cursor:pointer;
+}
+
+/* Right */
+
+.amenities .content > .right{
+    position:relative;
+    min-width:0;
+    display:block;
+}
+
+/* Grids */
+
+.amenities .outdoor-grid,
+.amenities .club-grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:15px 10px;
+}
+
+.amenities .club-grid{
+    display:none;
+}
+
+#outdoor:checked ~ .content .outdoor-grid{
+    display:grid;
+}
+
+#outdoor:checked ~ .content .club-grid{
+    display:none;
+}
+
+#club:checked ~ .content .outdoor-grid{
+    display:none;
+}
+
+#club:checked ~ .content .club-grid{
+    display:grid;
+}
+
+/* Icon */
+
+.amenities .item{
+    text-align:center;
+    color:#fff;
+    min-width:0;
+}
+
+.amenities .moon{
+    width:55px;
+    height:55px;
+    margin:auto;
+    background:url("../images/mainhed.png") center/contain no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.amenities .moon img{
+    width:27px;
+    height:27px;
+    object-fit:contain;
+    filter:brightness(0) invert(1);
+}
+
+.amenities .item p{
+    margin-top:5px;
+    font-size:8px;
+    line-height:1.25;
+}
+
+/* Bottom */
+
+.amenities .bottom-arrow{
+    display:flex;
+    justify-content:flex-end;
+    gap:7px;
+    margin-top:22px;
+}
+
+.amenities .bottom-arrow .arrow{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff;
+    color:#111;
+    cursor:pointer;
+}
+
+/* Responsive */
+
+@media(max-width:1100px){
+
+    .amenities .content{
+        grid-template-columns:1fr;
+    }
+
+    .amenities .content > .left{
+        text-align:center;
+    }
+
+    .amenities .outdoor-grid,
+    .amenities .club-grid{
+        grid-template-columns:repeat(4,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    .amenities{
+        padding:35px 20px;
+    }
+
+    .amenities .heading h1{
+        font-size:28px;
+    }
+
+    .amenities .tabs{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .amenities .tabs label{
+        width:220px;
+    }
+
+    .amenities .outdoor-grid,
+    .amenities .club-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .amenities .left h2{
+        font-size:26px;
+    }
+}
+
+@media(max-width:480px){
+
+    .amenities .outdoor-grid,
+    .amenities .club-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}

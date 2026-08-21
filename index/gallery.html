@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Project Gallery</title>
+
+<link rel="stylesheet" href="../style/gallery.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<section class="gallery-page">
+
+    <!-- Heading -->
+
+    <div class="gallery-heading">
+
+        <img src="../images/hed.png" alt="">
+
+        <div>
+            <p>PROJECT</p>
+            <h1>GALLERYS</h1>
+        </div>
+
+    </div>
+
+    <!-- Tabs -->
+
+    <input type="radio" name="tab" id="video" checked>
+    <input type="radio" name="tab" id="image">
+
+    <div class="gallery-box">
+
+        <div class="tabs">
+
+            <label for="video" class="video-tab">
+                <img src="../images/video-icon.png" alt="">
+                VIDEO GALLERY
+            </label>
+
+            <label for="image" class="image-tab">
+                <img src="../images/image-icon.png" alt="">
+                IMAGE GALLERY
+            </label>
+
+        </div>
+
+        <!-- VIDEO GALLERY -->
+
+        <div class="video-content">
+
+            <div class="video-card">
+
+                <iframe
+                    src="https://www.youtube.com/embed/Of6tZ51UTUk"
+                    title="Model Apartment Tour"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+
+                <p>Candeur Crescent Project | Model Apartment Tour</p>
+
+            </div>
+
+            <div class="video-card">
+
+                <iframe
+                    src="https://www.youtube.com/embed/yKSH9npUAyA"
+                    title="Project Video Tour"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+
+                <p>Candeur Crescent Project Video Tour</p>
+
+            </div>
+
+        </div>
+
+        <!-- IMAGE GALLERY -->
+
+        <div class="image-content">
+
+            <img src="../images/gallery1.jpg" alt="">
+            <img src="../images/gallery2.jpg" alt="">
+            <img src="../images/gallery3.jpg" alt="">
+            <img src="../images/gallery4.jpg" alt="">
+
+        </div>
+
+    </div>
+
+    <!-- Download -->
+
+    <div class="download">
+        <button>⬇ Download Brochure</button>
+    </div>
+
+</section>
+
+</body>
+</html>
